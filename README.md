@@ -19,7 +19,7 @@ Sistema completo para gestão de clínicas neurológicas com agendamento, WhatsA
 
 2. **Configurar Variáveis de Ambiente:**
    ```
-   NEXT_PUBLIC_SUPABASE_URL=https://orqqjstyodcaoltzvcud.supabase.co
+   NEXT_PUBLIC_SUPABASE_URL=https://jjxhjvcyutzhghfcoobo.supabase.co
    NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9ycXFqc3R5b2RjYW9sdHp2Y3VkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUwMTQ5NzAsImV4cCI6MjA3MDU5MDk3MH0.k7T45zXpzBTHHXt3fjGgxVF4QTNJ6iDtG4Vic6f7ENk
    ```
 
